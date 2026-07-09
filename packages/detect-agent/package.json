@@ -46,6 +46,7 @@
   },
   "files": [
     "dist",
+    "src/agents.json",
     "README.md",
     "CHANGELOG.md"
   ],
